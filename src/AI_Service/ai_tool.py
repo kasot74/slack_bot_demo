@@ -641,7 +641,7 @@ def get_technical_indicators(market: str, period: int = 15, limit: int = 500) ->
         period: 時間週期 (分鐘)，預設為 15
         limit: 返回的歷史數據量，範圍 20-500，預設為 500
     """
-    url = "https://herry537.sytes.net/max_api/analysis/indicators"
+    url = "https://herry537.link/max_api/analysis/indicators"
     params = {
         "market": market,
         "period": period,

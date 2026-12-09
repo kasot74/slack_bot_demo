@@ -56,7 +56,7 @@ def get_crypto_prices():
 
 def get_trading_volume_stats(symbol="BTCTWD"):
     """取得交易績效統計（已實現 + 未實現損益），改用後端 /trading/performance API。"""
-    url = f"https://herry537.sytes.net/max_api/trading/performance?symbol={symbol}"
+    url = f"https://herry537.link/max_api/trading/performance?symbol={symbol}"
 
     try:
         response = requests.get(url, headers=MAX_API_HEADERS, timeout=10)
@@ -121,8 +121,8 @@ def get_market_analysis(symbol="BTCTWD"):
     try:
         symbol = symbol.upper()  # 統一轉為大寫
         # 同時獲取訂單深度和成交記錄數據
-        depth_url = f"https://herry537.sytes.net/max_api/trading/orderdepth/{symbol}"
-        trades_url = f"https://herry537.sytes.net/max_api/trading/ordertrades/{symbol}"
+        depth_url = f"https://herry537.link/max_api/trading/orderdepth/{symbol}"
+        trades_url = f"https://herry537.link/max_api/trading/ordertrades/{symbol}"
 
         # 並發請求兩個API
         with concurrent.futures.ThreadPoolExecutor() as executor:
